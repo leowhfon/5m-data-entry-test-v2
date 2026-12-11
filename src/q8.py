@@ -20,7 +20,7 @@ Task
 
 (a) What does the buggy version actually return for [1, 2, 3, 4, 5, 6, 8], and why?
 
-    Answer:
+    Answer: 3 -- it counts the odd number, not even number
 
 (b) Fix the bug. Write the corrected function below.
     (A one-character change is enough, but you must understand why.)
@@ -29,10 +29,15 @@ Task
 def count_evens(numbers):
     # your corrected code here
     pass
-
+def count_evens(numbers):
+        count = 0
+        for n in numbers:
+            if n % 2 == 0:      # correction
+                count = count + 1
+        return count
 
 """
 (c) In one sentence, explain in plain English what `n % 2 == 0` checks.
 
-    Answer:
+    Answer: n % 2 == 0 -- this condition is to check if the number can be fully divided by 2; i.e. even number
 """
